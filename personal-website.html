@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Cho Him (Joe) Chan — IT support specialist based in Bicester, with over ten years of school IT support experience in Hong Kong. Open to IT support roles around Oxford, Milton Keynes and London." />
+<meta name="keywords" content="IT support, IT support Oxford, IT support Milton Keynes, IT support London, IT technician, helpdesk, Active Directory, school IT support, Cho Him Chan, Joe Chan, Bicester" />
+<meta name="author" content="Cho Him (Joe) Chan" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://chanchohim19890111-ctrl.github.io/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Cho Him (Joe) Chan" />
+<meta property="og:locale" content="en_GB" />
+<meta property="og:title" content="Cho Him (Joe) Chan — IT Support" />
+<meta property="og:description" content="IT support specialist based in Bicester, with over ten years of school IT support experience in Hong Kong. Open to IT support roles around Oxford, Milton Keynes and London." />
+<meta property="og:url" content="https://chanchohim19890111-ctrl.github.io/" />
+<meta property="og:image" content="https://chanchohim19890111-ctrl.github.io/og-image.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Cho Him Chan (Joe) — IT Support Specialist based in Bicester. 10+ years of school IT support, over 95% SLA achievement, 90% fixed at first contact, 1,000+ Active Directory accounts managed." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Cho Him (Joe) Chan — IT Support" />
+<meta name="twitter:description" content="IT support specialist based in Bicester, with over ten years of school IT support experience in Hong Kong. Open to IT support roles around Oxford, Milton Keynes and London." />
+<meta name="twitter:image" content="https://chanchohim19890111-ctrl.github.io/og-image.png" />
+<meta name="twitter:image:alt" content="Cho Him Chan (Joe) — IT Support Specialist based in Bicester. 10+ years of school IT support, over 95% SLA achievement, 90% fixed at first contact, 1,000+ Active Directory accounts managed." />
+<link rel="icon" href="data:," />
+<title>Cho Him (Joe) Chan — IT Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f6f8; --surface:#ffffff; --surface-2:#eef2f5;
+    --ink:#14202b; --muted:#54687a; --faint:#7d90a1;
+    --line:#dbe3ea; --accent:#0b6e6b; --accent-ink:#ffffff;
+    --accent-soft:#e0efed; --amber:#b97a12; --amber-soft:#f7ecd4;
+    --navy:#0e2233; --navy-ink:#eaf2f8; --navy-muted:#a9c0d2;
+    --shadow:0 1px 2px rgba(16,36,54,.06),0 10px 30px rgba(16,36,54,.07);
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b141d; --surface:#12202e; --surface-2:#182a3c;
+      --ink:#e8f0f6; --muted:#a9bccb; --faint:#7f96a9;
+      --line:#24394d; --accent:#2fb3ac; --accent-ink:#06231f;
+      --accent-soft:#123331; --amber:#e0aa4e; --amber-soft:#33270f;
+      --navy:#081521; --navy-ink:#eaf2f8; --navy-muted:#9db6c9;
+      --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important} }
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:"IBM Plex Sans",-apple-system,"Segoe UI",sans-serif;
+    font-size:16.5px; line-height:1.6;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:var(--accent)}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+  .mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+
+  /* ---------- nav ---------- */
+  header.nav{
+    position:sticky; top:0; z-index:20;
+    background:color-mix(in srgb, var(--bg) 88%, transparent);
+    backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-in{display:flex;align-items:center;gap:14px;min-height:58px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:700;letter-spacing:-.01em;padding:6px 0}
+  .monogram{
+    width:36px;height:36px;border-radius:10px;flex:none;
+    background:var(--navy);color:#fff;display:grid;place-items:center;
+    font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;letter-spacing:.04em;
+  }
+  @media (prefers-color-scheme: dark){ .monogram{background:var(--accent);color:var(--accent-ink)} }
+  .brand small{display:block;font-weight:500;color:var(--muted);font-size:12px;line-height:1.2}
+  nav.links{margin-left:auto;display:flex;gap:2px;flex-wrap:wrap;justify-content:flex-end}
+  nav.links a{
+    color:var(--muted);text-decoration:none;font-size:14.5px;font-weight:500;
+    padding:9px 11px;border-radius:9px;min-height:38px;display:inline-flex;align-items:center;
+  }
+  nav.links a:hover{color:var(--ink);background:var(--surface-2)}
+  nav.links a.cta{background:var(--accent);color:var(--accent-ink);font-weight:600;padding:9px 16px;margin-left:6px}
+  nav.links a.cta:hover{background:var(--accent);opacity:.9;color:var(--accent-ink)}
+  @media (max-width:720px){
+    .brand small{display:none}
+    nav.links a:not(.cta){display:none}
+  }
+
+  /* ---------- hero ---------- */
+  .hero{background:var(--navy);color:var(--navy-ink);overflow:hidden;position:relative}
+  .hero::after{
+    content:"";position:absolute;inset:0;pointer-events:none;opacity:.5;
+    background:
+      radial-gradient(560px 320px at 88% -10%, rgba(47,179,172,.28), transparent 65%),
+      radial-gradient(420px 280px at -8% 115%, rgba(224,170,78,.16), transparent 65%);
+  }
+  .hero-in{position:relative;z-index:1;padding-top:56px}
+  .status{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:.02em;
+    border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:6px 13px;color:var(--navy-ink);
+  }
+  .dot{width:8px;height:8px;border-radius:50%;background:#3ddc97;flex:none}
+  h1{font-size:clamp(38px,6.4vw,62px);line-height:1.06;letter-spacing:-.025em;margin:20px 0 6px;font-weight:700}
+  h1 .aka{color:var(--navy-muted);font-weight:500}
+  .role{font-size:clamp(19px,2.8vw,25px);color:#7fd6cf;font-weight:600;margin:0 0 16px;letter-spacing:-.01em}
+  .lede{max-width:660px;color:var(--navy-muted);font-size:17.5px;margin:0 0 26px}
+  .lede strong{color:var(--navy-ink);font-weight:600}
+  .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:30px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;min-height:46px;
+    padding:11px 20px;border-radius:12px;font-weight:600;font-size:15.5px;
+    text-decoration:none;border:1px solid transparent;cursor:pointer;
+    font-family:inherit;transition:opacity .15s ease, transform .15s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn-primary{background:#2fb3ac;color:#052622}
+  .btn-primary:hover{opacity:.92}
+  .btn-ghost{background:transparent;color:var(--navy-ink);border-color:rgba(255,255,255,.35)}
+  .btn-ghost:hover{border-color:rgba(255,255,255,.7)}
+  .facts{display:flex;gap:8px 22px;flex-wrap:wrap;color:var(--navy-muted);font-size:14.5px;padding-bottom:34px}
+  .facts span{display:inline-flex;align-items:center;gap:7px}
+  .facts svg{flex:none;opacity:.85}
+
+  /* metrics */
+  .metrics{
+    position:relative;z-index:1;display:grid;grid-template-columns:repeat(4,1fr);
+    border-top:1px solid rgba(255,255,255,.14);
+  }
+  .metric{padding:20px 18px 24px;border-left:1px solid rgba(255,255,255,.14)}
+  .metric:first-child{border-left:none;padding-left:0}
+  .metric b{display:block;font-size:clamp(24px,3.6vw,34px);letter-spacing:-.02em;line-height:1.1;color:#fff}
+  .metric span{color:var(--navy-muted);font-size:13.5px;line-height:1.45;display:block;margin-top:4px}
+  @media (max-width:720px){
+    .metrics{grid-template-columns:1fr 1fr}
+    .metric{padding:16px 14px 18px}
+    .metric:nth-child(odd){border-left:none;padding-left:0}
+    .metric:nth-child(n+3){border-top:1px solid rgba(255,255,255,.14)}
+    .hero-in{padding-top:40px}
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:58px 0 6px}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px}
+  .sec-head .no{font-family:"IBM Plex Mono",monospace;color:var(--accent);font-size:14px;font-weight:600}
+  h2{font-size:clamp(26px,4vw,34px);letter-spacing:-.02em;margin:0;line-height:1.15}
+  .sec-sub{color:var(--muted);max-width:680px;margin:6px 0 26px}
+  p{margin:0 0 14px}
+
+  .about-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:34px;align-items:start}
+  @media (max-width:820px){ .about-grid{grid-template-columns:1fr} }
+  .about-grid p{color:var(--muted)}
+  .about-grid p strong{color:var(--ink)}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+  .quick{padding:20px 22px}
+  .quick h3{margin:0 0 12px;font-size:15px;letter-spacing:.01em}
+  .quick dl{margin:0;display:grid;gap:11px}
+  .quick .row{display:grid;grid-template-columns:108px 1fr;gap:10px;font-size:14.5px}
+  .quick dt{color:var(--faint);font-family:"IBM Plex Mono",monospace;font-size:12px;padding-top:3px;text-transform:uppercase;letter-spacing:.05em}
+  .quick dd{margin:0;font-weight:500}
+
+  /* timeline */
+  .timeline{border-top:1px solid var(--line)}
+  .job{
+    display:grid;grid-template-columns:190px 1fr;gap:10px 30px;
+    padding:26px 0;border-bottom:1px solid var(--line);
+  }
+  @media (max-width:720px){ .job{grid-template-columns:1fr;gap:6px} }
+  .job .when{font-family:"IBM Plex Mono",monospace;font-size:13px;color:var(--faint);padding-top:5px;line-height:1.5}
+  .job h3{margin:0;font-size:19px;letter-spacing:-.01em}
+  .job .org{color:var(--accent);font-weight:600;font-size:15px;margin:2px 0 10px}
+  .job ul{margin:0;padding-left:19px;color:var(--muted);display:grid;gap:6px}
+  .job li::marker{color:var(--accent)}
+  .job li strong{color:var(--ink)}
+
+  /* skills */
+  .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media (max-width:900px){ .skill-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:580px){ .skill-grid{grid-template-columns:1fr} }
+  .skill-card{padding:20px 22px}
+  .skill-card h3{margin:0 0 4px;font-size:16.5px;display:flex;align-items:center;gap:9px}
+  .skill-card h3 svg{color:var(--accent);flex:none}
+  .skill-card p{color:var(--muted);font-size:14.5px;margin:0 0 14px}
+  .tags{display:flex;flex-wrap:wrap;gap:7px}
+  .tag{
+    font-size:13px;font-weight:500;background:var(--surface-2);
+    border:1px solid var(--line);border-radius:999px;padding:5px 11px;
+  }
+  .tag.hot{background:var(--accent-soft);border-color:transparent;color:var(--accent);font-weight:600}
+  @media (prefers-color-scheme: dark){ .tag.hot{color:#7fd6cf} }
+
+  /* project */
+  .project{display:grid;grid-template-columns:1.05fr 1fr;overflow:hidden}
+  @media (max-width:860px){ .project{grid-template-columns:1fr} }
+  .project-visual{background:var(--navy);padding:26px;display:grid;place-items:center;min-height:280px}
+  .project-body{padding:28px 30px}
+  .project-body .kicker{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--amber);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:0 0 8px}
+  .project-body h3{margin:0 0 10px;font-size:24px;letter-spacing:-.02em}
+  .project-body p{color:var(--muted)}
+  .project-body ul{margin:0 0 18px;padding-left:19px;color:var(--muted);display:grid;gap:6px}
+  .project-body li::marker{color:var(--amber)}
+  .btn-dark{background:var(--navy);color:#fff}
+  .btn-dark:hover{opacity:.9}
+  @media (prefers-color-scheme: dark){ .btn-dark{background:var(--accent);color:var(--accent-ink)} }
+
+  /* certs + education */
+  .two-col{display:grid;grid-template-columns:1.35fr 1fr;gap:16px;align-items:start}
+  @media (max-width:860px){ .two-col{grid-template-columns:1fr} }
+  .list-card{padding:8px 22px}
+  .list-card h3{margin:16px 0 4px;font-size:16.5px}
+  .cert{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid var(--line);align-items:flex-start}
+  .cert:last-child{border-bottom:none}
+  .cert .badge{
+    width:38px;height:38px;border-radius:10px;flex:none;display:grid;place-items:center;
+    background:var(--amber-soft);color:var(--amber);
+  }
+  .cert b{display:block;font-size:15.5px;line-height:1.35}
+  .cert span{color:var(--muted);font-size:13.5px}
+  .edu{padding:20px 22px}
+  .edu h3{margin:0 0 14px;font-size:16.5px}
+  .edu .item{padding:12px 0;border-bottom:1px solid var(--line)}
+  .edu .item:last-child{border-bottom:none;padding-bottom:2px}
+  .edu b{display:block;font-size:15.5px;line-height:1.4}
+  .edu span{color:var(--muted);font-size:13.5px}
+  .studying{
+    margin-top:16px;background:var(--accent-soft);border-radius:12px;padding:14px 16px;
+    font-size:14.5px;color:var(--ink);
+  }
+  .studying b{color:var(--accent)}
+  @media (prefers-color-scheme: dark){ .studying b{color:#7fd6cf} }
+
+  /* contact */
+  .contact{
+    margin:58px 0 0;background:var(--navy);color:var(--navy-ink);
+    border-radius:22px;padding:42px 40px;position:relative;overflow:hidden;
+  }
+  .contact::after{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(480px 260px at 95% 0%, rgba(47,179,172,.25), transparent 65%);
+  }
+  .contact > *{position:relative;z-index:1}
+  .contact h2{color:#fff;margin-bottom:10px}
+  .contact p{color:var(--navy-muted);max-width:560px;margin-bottom:24px}
+  .contact-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .copy-note{font-size:13.5px;color:#7fd6cf;min-height:20px}
+  @media (max-width:640px){ .contact{padding:32px 24px} .contact-actions .btn{width:100%;justify-content:center} }
+
+  footer{padding:34px 0 44px;color:var(--faint);font-size:13.5px}
+  .foot-in{display:flex;gap:10px 24px;flex-wrap:wrap;justify-content:space-between;border-top:1px solid var(--line);padding-top:20px}
+  footer a{color:var(--muted);text-decoration:none;padding:6px 0;display:inline-block}
+  footer a:hover{color:var(--ink)}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top" aria-label="Cho Him Chan — back to top">
+      <span class="monogram" aria-hidden="true">JC</span>
+      <span>Cho Him Chan<small>IT Support · Bicester</small></span>
+    </a>
+    <nav class="links" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#project">Project</a>
+      <a href="#certifications">Certifications</a>
+      <a class="cta" href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap hero-in">
+    <span class="status"><span class="dot" aria-hidden="true"></span>Open to IT support roles — Oxford · Milton Keynes · London</span>
+    <h1>Cho Him Chan <span class="aka">(Joe)</span></h1>
+    <p class="role">IT Support Specialist</p>
+    <p class="lede">Over <strong>ten years of IT support in Hong Kong schools</strong> — nine of them with the Education Bureau, supporting around 850 schools. I fix problems quickly, explain things plainly, and keep classrooms and offices running. Now based in Bicester and looking for my next IT support role in the UK.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://chanchohim19890111-ctrl.github.io/Joe-Chan-CV.pdf" target="_blank" rel="noopener" download>Download CV (PDF)
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 19h16"/></svg>
+      </a>
+      <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/chan-cho-him-433743310/" target="_blank" rel="noopener">LinkedIn profile
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+      </a>
+    </div>
+    <div class="facts">
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>Bicester, Oxfordshire</span>
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Right to work in the UK — no sponsorship needed</span>
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17h14M6.5 17a2.5 2.5 0 1 0 0 .01M17.5 17a2.5 2.5 0 1 0 0 .01M4 17l1.5-6h13L20 17M7 11l1.6-4h6.8L17 11"/></svg>Full UK driving licence, own car</span>
+      <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z"/></svg>Cantonese (native) · Mandarin (fluent) · English (full professional)</span>
+    </div>
+
+    <div class="metrics" aria-label="Key results">
+      <div class="metric"><b>10+ years</b><span>school IT support in Hong Kong</span></div>
+      <div class="metric"><b>&gt;95%</b><span>SLA achievement on support tickets</span></div>
+      <div class="metric"><b>90%</b><span>of classroom IT issues fixed at first contact</span></div>
+      <div class="metric"><b>1,000+</b><span>Active Directory accounts managed</span></div>
+    </div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section id="about">
+    <div class="sec-head"><span class="no">01</span><h2>About</h2></div>
+    <p class="sec-sub">Calm under pressure, organised, and used to being the person people call when something stops working five minutes before a lesson.</p>
+    <div class="about-grid">
+      <div>
+        <p>Most of my career has been spent in <strong>school IT support in Hong Kong</strong>. For nine years I worked with the <strong>Education Bureau</strong>, which looks after around 850 schools, supporting 200+ users and handling 25–30 tickets a day — including VIP support. I later supported the <strong>Hospital Authority</strong>, with 43 hospitals and over 90,000 staff.</p>
+        <p>The work was hands-on: Windows accounts and permissions in Active Directory, classroom devices and projectors, network and login problems, and rolling out upgrades across whole sites. Standardising group policy cut login issues by <strong>40%</strong>, and a clearer triage process reduced ticket bounce-backs by <strong>20%</strong>.</p>
+        <p>I moved to the UK in 2023 and currently work full-time in retail at Bicester Village, where I also cover as shop-floor leader and train new staff. It has kept my customer service sharp — but IT support is where my experience is, and that is the role I am looking to return to. Outside work I build small software projects in Python; the main one is below.</p>
+      </div>
+      <aside class="card quick" aria-label="Quick facts">
+        <h3>Quick facts</h3>
+        <dl>
+          <div class="row"><dt>Based</dt><dd>Bicester, Oxfordshire</dd></div>
+          <div class="row"><dt>Looking for</dt><dd>IT support roles — on-site, hybrid or remote</dd></div>
+          <div class="row"><dt>Travel</dt><dd>Happy to commute ~50 miles / 1 hour</dd></div>
+          <div class="row"><dt>Right to work</dt><dd>UK, no sponsorship required</dd></div>
+          <div class="row"><dt>Driving</dt><dd>Full UK manual licence, own car</dd></div>
+          <div class="row"><dt>Languages</dt><dd>Cantonese (native), Mandarin (fluent), English (full professional)</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head"><span class="no">02</span><h2>Experience</h2></div>
+    <p class="sec-sub">A decade of front-line support in education and healthcare, plus two years of UK customer-facing work.</p>
+    <div class="timeline">
+      <article class="job">
+        <div class="when">Aug 2024 — present<br>Bicester Village, UK</div>
+        <div>
+          <h3>Sales Associate (full-time)</h3>
+          <p class="org">New Balance</p>
+          <ul>
+            <li>Customer service in a busy outlet store; cover as <strong>shop-floor leader</strong> when management is tied up.</li>
+            <li>Deliver <strong>on-site training</strong> for new staff.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="when">Hong Kong</div>
+        <div>
+          <h3>IT Support — healthcare</h3>
+          <p class="org">Hospital Authority</p>
+          <ul>
+            <li>Supported staff across an organisation of <strong>43 hospitals and 90,000+ staff</strong>, where downtime affects patient-facing work.</li>
+            <li>Logged, prioritised and resolved incidents through <strong>Remedy and Jira</strong> ticketing.</li>
+          </ul>
+        </div>
+      </article>
+      <article class="job">
+        <div class="when">9 years<br>Hong Kong</div>
+        <div>
+          <h3>IT Support — schools</h3>
+          <p class="org">Education Bureau</p>
+          <ul>
+            <li>Supported <strong>200+ users</strong> across a bureau responsible for around <strong>850 schools</strong>, handling <strong>25–30 tickets a day</strong> including VIP support, with <strong>SLA achievement above 95%</strong>.</li>
+            <li>Managed <strong>1,000+ Active Directory accounts</strong> — creating and removing accounts, resetting passwords, setting permissions.</li>
+            <li>Ran <strong>Windows upgrades on 200+ devices</strong> and standardised group policy, cutting login issues by <strong>40%</strong>.</li>
+            <li>Fixed <strong>90% of classroom IT issues at first contact</strong>, so lessons could carry on.</li>
+            <li>Supported school systems day to day — <strong>eClass</strong> (virtual learning environment) and <strong>WebSAMS</strong> (school administration) — and helped staff use them.</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="sec-head"><span class="no">03</span><h2>Skills</h2></div>
+    <p class="sec-sub">What I have actually done, day in and day out — plus the development skills I am building on the side.</p>
+    <div class="skill-grid">
+      <div class="card skill-card">
+        <h3><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.6 8.6 0 0 1-3.8-.9L3 20l1-5.2a8.4 8.4 0 1 1 17-3.3Z"/></svg>IT support</h3>
+        <p>Front-line helpdesk work in schools and hospitals, on the phone, remotely and face to face.</p>
+        <div class="tags">
+          <span class="tag hot">1st / 2nd line support</span>
+          <span class="tag">Windows support</span>
+          <span class="tag">Classroom AV &amp; devices</span>
+          <span class="tag">VIP support</span>
+          <span class="tag">User training</span>
+          <span class="tag">Hardware troubleshooting</span>
+        </div>
+      </div>
+      <div class="card skill-card">
+        <h3><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="7" rx="2"/><rect x="3" y="13" width="18" height="7" rx="2"/><path d="M7 7.5h.01M7 16.5h.01"/></svg>Systems &amp; admin</h3>
+        <p>Account administration and ticket queues, kept tidy and within SLA.</p>
+        <div class="tags">
+          <span class="tag hot">Active Directory</span>
+          <span class="tag">Group Policy (GPO)</span>
+          <span class="tag">Jira</span>
+          <span class="tag">Remedy</span>
+          <span class="tag">eClass (VLE)</span>
+          <span class="tag">WebSAMS</span>
+          <span class="tag">Device rollouts</span>
+        </div>
+      </div>
+      <div class="card skill-card">
+        <h3><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 8-4 4 4 4M16 8l4 4-4 4"/></svg>Development</h3>
+        <p>Python is my main language. I build complete small projects, not just exercises.</p>
+        <div class="tags">
+          <span class="tag hot">Python</span>
+          <span class="tag">Flask</span>
+          <span class="tag">SQLite</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Git &amp; GitHub</span>
+          <span class="tag">Tkinter</span>
+          <span class="tag">three.js</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="project">
+    <div class="sec-head"><span class="no">04</span><h2>Featured project</h2></div>
+    <p class="sec-sub">Built to learn properly: a real, working application with tests, in the open on GitHub.</p>
+    <article class="card project">
+      <div class="project-visual" aria-hidden="true">
+        <svg width="100%" height="240" viewBox="0 0 420 240" role="img" aria-label="Illustration of a floor-plan editor">
+          <rect x="18" y="14" width="384" height="212" rx="12" fill="#12293d" stroke="rgba(255,255,255,.18)"/>
+          <circle cx="40" cy="36" r="5" fill="#e0655a"/><circle cx="60" cy="36" r="5" fill="#e0aa4e"/><circle cx="80" cy="36" r="5" fill="#3ddc97"/>
+          <rect x="108" y="28" width="190" height="16" rx="8" fill="rgba(255,255,255,.12)"/>
+          <!-- floor plan -->
+          <g stroke="#7fd6cf" stroke-width="2.5" fill="none">
+            <rect x="52" y="66" width="196" height="132" fill="rgba(47,179,172,.08)"/>
+            <path d="M52 132h92M144 66v66M144 132v66M196 132h52"/>
+          </g>
+          <g fill="rgba(255,255,255,.16)">
+            <rect x="64" y="78" width="52" height="26" rx="4"/>
+            <rect x="156" y="78" width="34" height="20" rx="4"/>
+            <rect x="64" y="148" width="40" height="34" rx="4"/>
+            <rect x="208" y="148" width="28" height="16" rx="4"/>
+          </g>
+          <circle cx="144" cy="132" r="5" fill="#e0aa4e"/>
+          <!-- side panel -->
+          <g fill="rgba(255,255,255,.14)">
+            <rect x="272" y="66" width="106" height="14" rx="7"/>
+            <rect x="272" y="92" width="84" height="11" rx="5.5"/>
+            <rect x="272" y="112" width="94" height="11" rx="5.5"/>
+            <rect x="272" y="132" width="70" height="11" rx="5.5"/>
+          </g>
+          <rect x="272" y="160" width="106" height="30" rx="9" fill="#2fb3ac"/>
+          <rect x="292" y="171" width="66" height="9" rx="4.5" fill="#052622" opacity=".55"/>
+        </svg>
+      </div>
+      <div class="project-body">
+        <p class="kicker">Python · Flask · SQLite</p>
+        <h3>Interior Design Studio</h3>
+        <p>A bilingual web application for an interior design studio, built as a portfolio project. It covers the whole job from first sketch to quotation.</p>
+        <ul>
+          <li>Drag-and-drop <strong>floor-plan editor</strong> with a <strong>three.js 3D view</strong></li>
+          <li>Quotation generation as <strong>PDF</strong></li>
+          <li>Matching <strong>Tkinter desktop app</strong> sharing the same data</li>
+          <li>Automated <strong>tests</strong> and a public commit history</li>
+        </ul>
+        <a class="btn btn-dark" href="https://github.com/chanchohim19890111-ctrl/interior-design-studio" target="_blank" rel="noopener">View on GitHub
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
+        </a>
+      </div>
+    </article>
+  </section>
+
+  <section id="certifications">
+    <div class="sec-head"><span class="no">05</span><h2>Certifications &amp; education</h2></div>
+    <p class="sec-sub">Certificates I hold, and what I am studying next.</p>
+    <div class="two-col">
+      <div class="card list-card">
+        <h3>Certifications</h3>
+        <div class="cert">
+          <span class="badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-2 7 5.5-3 5.5 3-2-7"/></svg></span>
+          <div><b>Oracle Cloud Infrastructure 2025 AI Foundations Associate</b><span>Oracle · Oct 2025 – Oct 2027</span></div>
+        </div>
+        <div class="cert">
+          <span class="badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-2 7 5.5-3 5.5 3-2-7"/></svg></span>
+          <div><b>Gemini Certified Educator</b><span>Google · Sep 2025 – Sep 2028</span></div>
+        </div>
+        <div class="cert">
+          <span class="badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-2 7 5.5-3 5.5 3-2-7"/></svg></span>
+          <div><b>Certified Python Developer — Advanced</b><span>W3Schools · Mar 2025</span></div>
+        </div>
+        <div class="cert">
+          <span class="badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 4.5v15Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+          <div><b>CompTIA A+ training completed</b><span>ZAK Learning · Jun 2025 — all training modules completed</span></div>
+        </div>
+        <div class="cert">
+          <span class="badge"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V4a2 2 0 0 0-2-2H6.5A2.5 2.5 0 0 0 4 4.5v15Z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg></span>
+          <div><b>IT Essentials II: Network Operating Systems</b><span>Cisco Networking Academy · course completion</span></div>
+        </div>
+      </div>
+      <div class="card edu">
+        <h3>Education</h3>
+        <div class="item">
+          <b>Higher Diploma in Computer Systems Administration</b>
+          <span>Hong Kong Institute of Vocational Education · 2007 – 2011</span>
+        </div>
+        <div class="item">
+          <b>Diploma in Web Design and Programming</b>
+          <span>Systematic Computer Education Centre · 2017</span>
+        </div>
+        <div class="studying"><b>Currently studying:</b> CompTIA A+ (220-1201 / 220-1202), one lesson a day alongside full-time work.</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="contact" id="contact">
+    <h2>Looking for IT support?</h2>
+    <p>I am based in Bicester and can travel around Oxford, Milton Keynes, Northamptonshire and London. If you have a role that fits, I would be glad to hear from you.</p>
+    <div class="contact-actions">
+      <a class="btn btn-primary" href="mailto:chanchohim19890111@gmail.com">Email me</a>
+      <button class="btn btn-ghost" id="copy-email" type="button">Copy email address</button>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/in/chan-cho-him-433743310/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="copy-note" id="copy-note" role="status" aria-live="polite"></p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="wrap foot-in">
+    <span>© <span id="year">2026</span> Cho Him Chan · Bicester, Oxfordshire</span>
+    <span>
+      <a href="https://www.linkedin.com/in/chan-cho-him-433743310/" target="_blank" rel="noopener">LinkedIn</a>
+      &nbsp;·&nbsp;
+      <a href="https://github.com/chanchohim19890111-ctrl/interior-design-studio" target="_blank" rel="noopener">GitHub project</a>
+      &nbsp;·&nbsp;
+      <a href="#top">Back to top</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  var btn = document.getElementById('copy-email');
+  var note = document.getElementById('copy-note');
+  btn.addEventListener('click', function () {
+    var email = 'chanchohim19890111@gmail.com';
+    function done(ok) {
+      note.textContent = ok ? 'Copied: ' + email : email;
+      if (ok) setTimeout(function () { note.textContent = ''; }, 4000);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(function () { done(true); }, function () { done(false); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = email; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      done(ok);
+    }
+  });
+</script>
+</body>
+</html>
